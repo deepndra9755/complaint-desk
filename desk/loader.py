@@ -1,7 +1,6 @@
 import pandas as pd
 from pydantic import ValidationError
-import model
-
+from desk import model
 
 def loader():
     correct_values = []
@@ -34,10 +33,3 @@ def loader():
     except FileNotFoundError:
         print("Complaint CSV file not found.")
         return [], []
-
-
-if __name__ == "__main__":
-    correct, failed = loader()
-
-    print("Total valid:", len(correct))
-    print("Total invalid:", len(failed))
