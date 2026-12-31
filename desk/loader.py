@@ -1,6 +1,6 @@
 import pandas as pd
 from pydantic import ValidationError
-from desk import model
+import model
 
 def loader():
     correct_values = []

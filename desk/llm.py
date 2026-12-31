@@ -2,7 +2,7 @@
 import os
 from dotenv import load_dotenv
 from openai import AsyncOpenAI
-from desk import model
+import model
 
 
 SYSTEM = """You are a banking complaint classification specialist.
